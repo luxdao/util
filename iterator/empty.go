@@ -3,7 +3,7 @@
 
 package iterator
 
-import "github.com/luxfi/util"
+import "lux.network/util"
 
 var _ Iterator[any] = Empty[any]{}
 

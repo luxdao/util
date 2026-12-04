@@ -6,7 +6,7 @@ package heap
 import (
 	"container/heap"
 
-	"github.com/luxfi/util"
+	"lux.network/util"
 )
 
 var _ heap.Interface = (*queue[int])(nil)
